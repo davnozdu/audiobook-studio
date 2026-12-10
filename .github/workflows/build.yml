@@ -3,6 +3,10 @@ on:
   push:
     branches: [main, fix/speech-endings-voices, feat/telegram-cloud]
     tags: ['v*']
+    paths-ignore:
+      - '**.md'
+      - '.github/FUNDING.yml'
+      - 'LICENSE*'
   workflow_dispatch:
 permissions:
   contents: read
